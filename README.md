@@ -5,7 +5,7 @@ Building resilient systems at the intersection of **embedded computing**, **loca
 I favor software and hardware you can inspect, own, and keep running when upstream clouds or networks go dark.
 
 - **Day job:** Field Application Engineer focused on embedded compute, edge platforms, and AI accelerators
-- **Radio & EmCom:** AREDN Ambassador · Chief Radio Officer & Technical Director, Tri-Cities RACES (San Clemente, Dana Point & San Juan Capistrano)
+- **Radio & EmCom:** AREDN Ambassador · Technical Director, Tri-Cities RACES (San Clemente, Dana Point & San Juan Capistrano)
 - **Writing & Lab Notes:** [km6slf.com](https://www.km6slf.com/about-bill-kreutinger-km6slf/) · [km6slftech.com/notes](https://km6slftech.com/notes/)
 - **Weights & Quantization:** [huggingface.co/km6slf](https://huggingface.co/km6slf)
 - **Community:** [Discord](https://discord.gg/weAmrTWFkW)
